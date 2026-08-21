@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <link rel="stylesheet" href="Style.CSS">
+  <title>Deepseek</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Play:wght@400;700&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+</head>
+<body>
+  <h1><small>Deepseek</small></h1>
+  <img src="Imagenes y Videos\23232323.png" alt="Deepseek" width="300">
+  <p>DeepSeek es una empresa china dedicada a la investigación en inteligencia artificial, que nació en 2023 en Hangzhou, gracias a Liang Wenfeng, quien también es cofundador del fondo de inversión cuantitativo High-Flyer Capital Management. Su enfoque principal son los modelos de lenguaje grandes (LLM) de código abierto, con el objetivo de hacer que el entrenamiento y la inferencia sean más económicos.</p>
+  <p>Lo que realmente los distingue de gigantes como OpenAI o Anthropic es su política de transparencia: publican los pesos de sus modelos de forma abierta, lo que permite a cualquiera descargarlos, modificarlos y ejecutarlos en sus propios servidores.</p>
+  <br>
+  <h1>Características principales</h1>
+<br>
+<table border="1">
+<tr>
+<th>Caracteristica</th>
+<th>Descripcion</th>
+</tr>
+<tr>
+<td>Codigo abierto</td>
+<td>Modelos publicados bajo licencias permisivas (MIT), pesos disponibles en HuggingFace y ModelScope.</td>
+</tr>
+<tr>
+<td>Arquitectura MoE</td>
+<td>Usa Mixture-of-Experts: muchos parametros totales pero solo activa una fraccion por token.</td>
+</tr>
+<tr>
+<td>Costo muy bajo</td>
+<td>Precios de API mucho mas baratos que modelos cerrados equivalentes.</td>
+</tr>
+<tr>
+<td>Contexto extenso</td>
+<td>Hasta 1 millon de tokens de contexto en los modelos mas recientes.</td>
+</tr>
+<tr>
+<td>Fuerte en razonamiento y codigo</td>
+<td>Destaca en benchmarks de programacion, matematicas y razonamiento logico.</td>
+</tr>
+<tr>
+<td>Modo "Thinking"</td>
+<td>Cadenas de razonamiento explicitas para problemas complejos.</td>
+</tr>
+<tr>
+<td>Compatibilidad de API</td>
+<td>Compatible con formatos de API de OpenAI y Anthropic.</td>
+</tr>
+</table>
+<h1>Principales modelos</h1>
+<table border="1" cellpadding="8" cellspacing="0">
+<tr>
+<th>Modelo</th>
+<th>Lanzamiento</th>
+<th>Enfoque</th>
+<th>Notas</th>
+</tr>
+<tr>
+<td>DeepSeek V3</td>
+<td>Diciembre 2024</td>
+<td>Modelo general (MoE)</td>
+<td>671 mil millones de parametros totales, ~37 mil millones activos por token.</td>
+</tr>
+<tr>
+<td>DeepSeek R1</td>
+<td>Enero 2025</td>
+<td>Razonamiento</td>
+<td>Especializado en razonamiento de multiples pasos, matematicas y programacion.</td>
+</tr>
+<tr>
+<td>DeepSeek VL2</td>
+<td>2025</td>
+<td>Vision-lenguaje</td>
+<td>Comprension multimodal eficiente (imagen + texto).</td>
+</tr>
+<tr>
+<td>DeepSeek V4 (Pro / Flash)</td>
+<td>Abril 2026</td>
+<td>Modelo general de ultima generacion</td>
+<td>V4-Pro: 1.6 billones de parametros totales. V4-Flash: 284 mil millones. Contexto de 1M tokens.</td>
+</tr>
+</table>
+<h1>Ejemplos de uso</h1>
+<table border="1" cellpadding="8" cellspacing="0">
+<tr>
+<th>Caso de uso</th>
+<th>Como se aplica DeepSeek</th>
+</tr>
+<tr>
+<td>Programacion y depuracion de codigo</td>
+<td>Generar, explicar o corregir codigo; alto desempeño en benchmarks como SWE-bench.</td>
+</tr>
+<tr>
+<td>Automatizacion de flujos de trabajo (agentes)</td>
+<td>Actua como "cerebro" de agentes que deciden que accion ejecutar segun instrucciones en lenguaje natural.</td>
+</tr>
+<tr>
+<td>Analisis de documentos extensos</td>
+<td>Gracias al contexto de hasta 1 millon de tokens, procesa libros, informes o bases de codigo completas.</td>
+</tr>
+<tr>
+<td>Resolucion de problemas matematicos y logicos</td>
+<td>El modo "Thinking"/R1 permite razonamiento paso a paso.</td>
+</tr>
+<tr>
+<td>Despliegue propio (self-hosting)</td>
+<td>Empresas descargan los pesos y ejecutan el modelo en su propia infraestructura.</td>
+</tr>
+<tr>
+<td>Chat de uso general</td>
+<td>Disponible gratis en chat.deepseek.com para preguntas, redaccion, traduccion, etc.</td>
+</tr>
+</table>
+<h1>Comparacion rapida con otros modelos</h1>
+<table border="1" cellpadding="8" cellspacing="0">
+<tr>
+<th>Aspecto</th>
+<th>DeepSeek</th>
+<th>Modelos cerrados (GPT, Claude, Gemini)</th>
+</tr>
+<tr>
+<td>Acceso a pesos</td>
+<td>Abiertos (se pueden descargar)</td>
+<td>Cerrados, solo acceso via API</td>
+</tr>
+<tr>
+<td>Costo de API</td>
+<td>Muy bajo</td>
+<td>Generalmente mas alto</td>
+</tr>
+<tr>
+<td>Autoalojamiento</td>
+<td>Posible</td>
+<td>No disponible</td>
+</tr>
+<tr>
+<td>Rendimiento en benchmarks</td>
+<td>Competitivo, cercano a los mejores</td>
+<td>Suele liderar en promedio</td>
+</tr>
+</table>
+<hr>
+<footer>
+<p>Trabajo Práctico</p>
+<p>Hecho por Matias Denis</p>
+<p>Profe: Jacqueline</p>
+</footer>
+</body>
+</html>

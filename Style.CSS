@@ -1,0 +1,58 @@
+body {
+  background-image: url('Imagenes y Videos/Fondo.jpg');
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  background-position: center;
+  background-size: cover; 
+}
+
+section h3 {
+    color: white;
+}
+section h1 {
+    color: white;
+}
+section p {
+    color: rgb(8, 8, 8);
+}
+
+header p{
+    color: black;
+}
+
+a {
+    color: white;
+}
+
+p{
+    color: rgb(255, 255, 255);
+}
+
+h1{
+    color: white;
+}
+
+header p{
+    color: white;
+}
+
+section h3{
+    text-shadow: 8px 5px 6px rgba(0,0,0,1);
+}
+
+body {
+    border: 24px groove #000000;
+    color: black;
+}
+small {
+    color: white;
+}
+tr {
+    color: rgb(255, 254, 254);
+}
+td {
+    color: rgb(255, 255, 255);
+}
+th{
+    color: white;
+}
